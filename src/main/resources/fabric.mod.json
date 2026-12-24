@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pingvisuals",
+  "version": "${version}",
+  "name": "Ping Visuals",
+  "description": "Lightweight visual enhancements for Minecraft.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.pingvisuals.PingVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
